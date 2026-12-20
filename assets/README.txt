@@ -1,0 +1,1 @@
+Photo layout placeholders are currently built into index.html. Add your photos later by replacing the .photo-placeholder blocks with <img src='assets/your-photo.jpg'> elements, then place your image files in this folder.
