@@ -6,7 +6,10 @@ const envelope = document.getElementById("envelope");
 const mainContent = document.getElementById("mainContent");
 const openButton = document.getElementById("openButton");
 
-openButton.addEventListener("click", () => {
+let invitationOpened = false;
+function openInvitation() {
+  if (invitationOpened) return;
+  invitationOpened = true;
   envelope.classList.add("open");
   openButton.disabled = true;
   openButton.textContent = "YOUR INVITATION IS OPENING...";
@@ -21,6 +24,15 @@ openButton.addEventListener("click", () => {
     mainContent.classList.remove("hidden");
     window.scrollTo(0, 0);
   }, 1700);
+}
+
+// The whole cover is interactive; the button remains as a clear visual cue.
+opening.addEventListener("click", openInvitation);
+opening.addEventListener("keydown", event => {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    openInvitation();
+  }
 });
 
 document.getElementById("menuToggle").addEventListener("click", () => {
