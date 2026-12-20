@@ -1,162 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#071b35" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08182c">
+  <meta name="description" content="Join Đinh Thành Trí to celebrate graduation on Sunday, 27 December 2026 at University of Transport Ho Chi Minh City.">
   <title>You're Invited | Graduation Celebration</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="grain"></div>
-  <section class="opening" id="opening" role="button" tabindex="0" aria-label="Click anywhere to open invitation">
-    <div class="opening-stars" aria-hidden="true">✦　 ·　 ✧　　 ✦　　·　✧</div>
-    <div class="opening-orbit orbit-one" aria-hidden="true"></div><div class="opening-orbit orbit-two" aria-hidden="true"></div>
-    <div class="opening-sparkle sparkle-one" aria-hidden="true">✧</div><div class="opening-sparkle sparkle-two" aria-hidden="true">✦</div>
-    <div class="opening-corner corner-tl" aria-hidden="true">✦</div><div class="opening-corner corner-br" aria-hidden="true">✦</div>
-    <p class="eyebrow">A NEW CHAPTER BEGINS</p>
-    <div class="envelope-wrap" id="envelopeWrap">
-      <div class="envelope" id="envelope">
-        <div class="letter-peek"><span>YOU'RE INVITED</span><b>Class of 2026</b></div>
-        <div class="env-back"></div>
-        <div class="env-front"></div>
-        <div class="env-flap"></div>
-        <div class="wax-seal">T</div>
-      </div>
+  <!-- OPENING: click anywhere to open -->
+  <section class="opening" id="opening" role="button" tabindex="0" aria-label="Open the invitation">
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <div class="ring r1" aria-hidden="true"></div><div class="ring r2" aria-hidden="true"></div><div class="ring r3" aria-hidden="true"></div>
+    <p class="open-kicker">A new chapter begins</p>
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="letter"><small>You're invited</small><b>Class of 2026</b><i>✦</i></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="seal">T</div>
     </div>
-    <h1 class="opening-title">A moment worth<br><em>celebrating.</em></h1>
-    <p class="opening-copy">A little note, a big milestone.<br>Click anywhere to open your invitation.</p>
-    <button class="gold-button" id="openButton">OPEN INVITATION <span>↗</span></button>
-    <p class="tiny-note">WITH JOY & GRATITUDE · 2026</p>
+    <h1 class="open-title">A moment worth <em>celebrating.</em></h1>
+    <p class="open-copy">Tap anywhere to open your invitation.</p>
+    <button class="btn" id="openButton" type="button">Open invitation</button>
   </section>
 
   <main id="mainContent" class="hidden">
     <nav class="nav">
       <a class="brand" href="#top">TT<span>.</span></a>
-      <div class="nav-links"><a href="#story">MY JOURNEY</a><a href="#details">THE CELEBRATION</a><a href="#gallery">MEMORIES</a><a href="#rsvp">RSVP</a></div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links" id="navLinks"><a href="#story">My journey</a><a href="#details">The celebration</a><a href="#gallery">Memories</a><a href="#rsvp">RSVP</a></div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     </nav>
 
     <header class="hero" id="top">
-      <div class="hero-lines"></div>
+      <span class="hero-year" aria-hidden="true">2026</span>
       <div class="hero-content">
-        <p class="eyebrow gold hero-eyebrow">THE NEXT CHAPTER STARTS HERE</p>
-        <p class="hero-small hero-invite">PLEASE JOIN ME TO CELEBRATE</p>
-        <h1>Graduation<br><em>Celebration</em></h1>
-        <div class="hero-rule"><span>✦</span></div>
-        <p class="graduate-name hero-graduate">ĐINH THÀNH TRÍ</p>
-        <p class="hero-school hero-university">UNIVERSITY OF TRANSPORT HO CHI MINH CITY</p>
-        <a class="scroll-cue" href="#story">SCROLL TO EXPLORE <span>↓</span></a>
+        <p class="hero-lead">The next chapter starts here</p>
+        <p class="hero-sub">Please join me to celebrate my</p>
+        <h1>Graduation <em>Celebration</em></h1>
+        <p class="hero-name">Đinh Thành Trí</p>
+        <p class="hero-uni">University of Transport Ho Chi Minh City</p>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div><b id="cdD">--</b><span>days</span></div><div><b id="cdH">--</b><span>hours</span></div><div><b id="cdM">--</b><span>minutes</span></div>
+        </div>
+        <p class="countdown-note" id="cdNote">until Sunday, 27 December · 8:30 AM</p>
       </div>
-      <div class="hero-side">CLASS OF <b>2026</b></div>
     </header>
 
-    <section class="intro section" id="story">
-      <div class="section-index">01 / A PERSONAL NOTE</div>
-      <div class="intro-grid">
-        <div><p class="eyebrow gold">THE JOURNEY</p><h2>Every ending<br>holds a <em>beginning.</em></h2></div>
-        <div class="intro-copy">
+    <section class="section story" id="story">
+      <div class="story-grid">
+        <h2>Every ending holds a beginning.</h2>
+        <div class="prose">
           <p>Four years of lessons, late nights, unexpected challenges, friendships and memories have led to this moment.</p>
           <p>As I turn the page to a new chapter, I would be truly happy to have you by my side to celebrate this milestone. Your support has been part of my journey, and this occasion would mean even more with you there.</p>
-          <p class="signature">With gratitude,<br><strong>Trí</strong></p>
+          <p class="sign">With gratitude,<br><strong>Trí</strong></p>
         </div>
       </div>
     </section>
 
-    <section class="quote-band">
-      <span class="quote-mark">“</span>
-      <p>The tassel was worth<br><em>the hassle.</em></p>
-      <span class="quote-credit">A CHAPTER TO REMEMBER · 2026</span>
+    <section class="quote">
+      <p>“The tassel was worth <em>the hassle.</em>”</p>
     </section>
 
-    <section class="details section" id="details">
-      <div class="section-index">02 / SAVE THE DATE</div>
-      <div class="details-heading"><p class="eyebrow gold">YOU ARE INVITED</p><h2>Let's make this<br><em>moment memorable.</em></h2></div>
-      <div class="event-card event-card-refined">
-        <div class="event-top"><span>THE GRADUATION CELEBRATION</span><span>CLASS OF 2026</span></div>
-        <div class="event-main">
-          <div class="event-item date-event">
-            <span class="event-label">DATE</span>
-            <div class="calendar-date" aria-label="Sunday, 27 December 2026">
-              <div class="calendar-month"><span>DECEMBER</span><b>2026</b></div>
-              <div class="calendar-week"><span>SUN</span><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span></div>
-              <div class="calendar-days">
-                <i></i><i></i>
-                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
-                <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
-                <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
-                <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
-                <strong aria-label="27 December">27</strong><span>28</span><span>29</span><span>30</span><span>31</span><i></i><i></i>
-              </div>
-            </div>
-            <small class="event-subline">SUNDAY, 27 DECEMBER 2026</small>
-          </div>
-          <div class="event-item time-event">
-            <span class="event-label">TIME</span>
-            <strong class="event-time">8:30 <small>AM</small><span>—</span>10:30 <small>AM</small></strong>
-            <small class="event-subline">ARRIVAL &amp; GATHERING</small>
-          </div>
-          <div class="event-item venue-event">
-            <span class="event-label">VENUE</span>
-            <strong>University of Transport<br>Ho Chi Minh City</strong>
-            <small class="event-subline">02 Võ Oanh, Thạnh Mỹ Tây,<br>Ho Chi Minh City</small>
-            <a class="venue-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Truong+Dai+hoc+Giao+Thong+Van+Tai+TP+Ho+Chi+Minh+02+Vo+Oanh+Thanh+My+Tay" target="_blank" rel="noreferrer">VIEW VENUE LOCATION ↗</a>
-          </div>
+    <section class="section details" id="details">
+      <header class="sec-head center"><h2>Save the date</h2><p>Sunday, 27 December 2026 · University of Transport Ho Chi Minh City</p></header>
+
+      <article class="ticket">
+        <div class="ticket-cal">
+          <div class="cal" id="cal" aria-label="December 2026, 27th circled"></div>
+          <button class="btn btn-ghost" id="icsButton" type="button">Add to calendar</button>
         </div>
-        <div class="parking-box">
-          <div class="parking-heading">
-            <div><span class="event-label">PARKING INFORMATION</span><h3>Parking near the venue</h3></div>
-            <span class="parking-note">THREE NEARBY OPTIONS</span>
-          </div>
-          <div class="parking-list">
-            <div class="parking-option"><span class="parking-priority">PRIORITY 01</span><p>44 Võ Oanh, Thạnh Mỹ Tây,<br>Hồ Chí Minh, Việt Nam</p><a href="https://maps.app.goo.gl/tu5yMnsAbZ7H71uB6" target="_blank" rel="noreferrer">GET DIRECTIONS <span>↗</span></a></div>
-            <div class="parking-option"><span class="parking-priority">PRIORITY 02</span><p>36/70 Nguyễn Gia Trí, Thạnh Mỹ Tây,<br>Hồ Chí Minh 700000, Việt Nam</p><a href="https://maps.app.goo.gl/gSGiq3XtLmRwkkWi6" target="_blank" rel="noreferrer">GET DIRECTIONS <span>↗</span></a></div>
-            <div class="parking-option"><span class="parking-priority">PRIORITY 03</span><p>168/38A Nguyễn Gia Trí, Thạnh Mỹ Tây,<br>Hồ Chí Minh, Việt Nam</p><a href="https://maps.app.goo.gl/Vp7EGXtpcAE9cdNA9" target="_blank" rel="noreferrer">GET DIRECTIONS <span>↗</span></a></div>
-          </div>
+        <div class="ticket-info">
+          <div class="info-row"><span>Time</span><strong>8:30 AM – 10:30 AM</strong><small>Arrival and gathering</small></div>
+          <div class="info-row"><span>Venue</span><strong>University of Transport Ho Chi Minh City</strong><small>02 Võ Oanh, Thạnh Mỹ Tây, Ho Chi Minh City</small>
+            <a class="link" href="https://www.google.com/maps/search/?api=1&query=Truong+Dai+hoc+Giao+Thong+Van+Tai+TP+Ho+Chi+Minh+02+Vo+Oanh+Thanh+My+Tay" target="_blank" rel="noreferrer">Open venue in Maps ↗</a></div>
         </div>
-        <div class="event-bottom"><span>LOOKING FORWARD TO SEEING YOU</span><span class="event-bottom-note">A DAY TO CELEBRATE · 2026</span></div>
+      </article>
+
+      <div class="parking">
+        <h3>Where to park</h3>
+        <p>Three spots near the venue. Try them in this order.</p>
+        <ol>
+          <li><i>1</i><span>44 Võ Oanh, Thạnh Mỹ Tây, Hồ Chí Minh, Việt Nam</span><a class="link" href="https://maps.app.goo.gl/tu5yMnsAbZ7H71uB6" target="_blank" rel="noreferrer">Directions ↗</a></li>
+          <li><i>2</i><span>36/70 Nguyễn Gia Trí, Thạnh Mỹ Tây, Hồ Chí Minh 700000, Việt Nam</span><a class="link" href="https://maps.app.goo.gl/gSGiq3XtLmRwkkWi6" target="_blank" rel="noreferrer">Directions ↗</a></li>
+          <li><i>3</i><span>168/38A Nguyễn Gia Trí, Thạnh Mỹ Tây, Hồ Chí Minh, Việt Nam</span><a class="link" href="https://maps.app.goo.gl/Vp7EGXtpcAE9cdNA9" target="_blank" rel="noreferrer">Directions ↗</a></li>
+        </ol>
       </div>
-      <p class="details-note">Kindly let me know if you can make it by submitting the RSVP below.</p>
-      <p class="contact-note">QUESTIONS? CALL / MESSAGE <a href="tel:+84917550673">0917 550 673</a></p>
+      <p class="contact">Questions? Call or message <a href="tel:+84917550673">0917 550 673</a></p>
     </section>
 
-    <section class="gallery section" id="gallery">
-      <div class="section-index">03 / MOMENTS & MEMORIES</div>
-      <div class="gallery-head"><div><p class="eyebrow gold">THE LITTLE THINGS</p><h2>Collected<br><em>memories.</em></h2></div><p>Some moments deserve<br>to stay a little longer.</p></div>
-      <div class="photo-grid">
-        <div class="photo photo-large"><div class="photo-placeholder"><span>YOUR GRADUATION PORTRAIT</span><small>ADD PHOTO 01</small></div><span>01 — THE JOURNEY</span></div>
-        <div class="photo photo-small"><div class="photo-placeholder"><span>YOUR UNIVERSITY MEMORY</span><small>ADD PHOTO 02</small></div><span>02 — THE PEOPLE</span></div>
-        <div class="photo photo-small"><div class="photo-placeholder"><span>YOUR CELEBRATION PHOTO</span><small>ADD PHOTO 03</small></div><span>03 — THE MOMENT</span></div>
-        <div class="photo photo-small"><div class="photo-placeholder"><span>THE PEOPLE WHO MATTER</span><small>ADD PHOTO 04</small></div><span>04 — TOGETHER</span></div>
-        <div class="photo photo-small"><div class="photo-placeholder"><span>A DAY TO REMEMBER</span><small>ADD PHOTO 05</small></div><span>05 — FOREVER</span></div>
+    <section class="section gallery" id="gallery">
+      <header class="sec-head"><h2>Collected memories</h2><p>Some moments deserve to stay a little longer.</p></header>
+      <!-- To add a photo: replace the <div class="ph">…</div> inside a figure with <img src="assets/your-photo.jpg" alt="Describe the photo"> -->
+      <div class="photos">
+        <figure class="frame big"><div class="ph"><span>Graduation portrait</span></div><figcaption>The journey</figcaption></figure>
+        <figure class="frame"><div class="ph"><span>University memory</span></div><figcaption>The people</figcaption></figure>
+        <figure class="frame"><div class="ph"><span>Celebration photo</span></div><figcaption>The moment</figcaption></figure>
+        <figure class="frame"><div class="ph"><span>People who matter</span></div><figcaption>Together</figcaption></figure>
+        <figure class="frame"><div class="ph"><span>A day to remember</span></div><figcaption>Forever</figcaption></figure>
       </div>
     </section>
 
-    <section class="rsvp section" id="rsvp">
-      <div class="section-index">04 / THE REPLY</div>
+    <section class="section rsvp" id="rsvp">
       <div class="rsvp-box">
-        <p class="eyebrow gold">KINDLY RESPOND</p>
-        <h2>Will you<br><em>join me?</em></h2>
-        <p class="rsvp-copy">It would mean so much to celebrate this milestone together.</p>
+        <h2>Will you join me?</h2>
+        <p class="rsvp-copy">It would mean so much to celebrate this milestone together. Please reply when you can.</p>
         <form id="rsvpForm">
-          <label for="guestName">YOUR NAME</label><input id="guestName" name="name" placeholder="Your full name" required>
-          <label for="attendance">WILL YOU BE ATTENDING?</label>
-          <select id="attendance" name="attendance" required><option value="">Please select</option><option>Joyfully accepts</option><option>Regretfully declines</option></select>
-          <label for="message">A LITTLE MESSAGE (OPTIONAL)</label><textarea id="message" name="message" rows="3" placeholder="Leave a note for Trí..."></textarea>
-          <button class="gold-button submit-button" type="submit">SEND RSVP <span>↗</span></button>
+          <label for="guestName">Your name</label>
+          <input id="guestName" name="name" placeholder="Your full name" autocomplete="name" required>
+          <fieldset>
+            <legend>Will you be attending?</legend>
+            <label class="pill"><input type="radio" name="attendance" value="Joyfully accepts" required><span>Joyfully accepts</span></label>
+            <label class="pill"><input type="radio" name="attendance" value="Regretfully declines"><span>Regretfully declines</span></label>
+          </fieldset>
+          <label for="message">A little message (optional)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Leave a note for Trí..."></textarea>
+          <button class="btn" type="submit">Send RSVP</button>
         </form>
+        <p class="thanks hidden" id="thanks">Thank you! Your email app should have opened. Just press send to finish your RSVP.</p>
       </div>
     </section>
 
     <footer class="footer">
-      <div class="footer-star">✦</div>
-      <p class="eyebrow">THANK YOU FOR BEING PART OF MY STORY</p>
+      <p>Thank you for being part of my story</p>
       <h2>See you <em>there.</em></h2>
-      <p class="footer-name">ĐINH THÀNH TRÍ · CLASS OF 2026</p>
-      <span class="copyright">MADE WITH GRATITUDE · 2026</span>
+      <small>Đinh Thành Trí · Class of 2026</small>
     </footer>
   </main>
   <script src="script.js"></script>

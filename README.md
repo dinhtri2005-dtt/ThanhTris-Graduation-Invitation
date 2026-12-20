@@ -1,26 +1,30 @@
-# Personal Graduation Invitation Website
+# Graduation Invitation Website
 
-A responsive graduation invitation website with an interactive envelope opening, navy/white/champagne-gold palette, story section, event details, photo gallery and email-based RSVP.
+A responsive graduation invitation for Đinh Thành Trí: interactive envelope opening, countdown, calendar with the date circled, add-to-calendar button, parking guide, photo gallery and email RSVP.
+
+## Files
+- `index.html` - page content
+- `style.css` - design
+- `script.js` - envelope, countdown, calendar, RSVP
+- `assets/` - put your photos here
+- `.nojekyll` - tells GitHub Pages to serve the files as they are
 
 ## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in a browser. For best results, use VS Code + Live Server.
+Open `index.html` in a browser (or use VS Code + Live Server).
 
-## Personalize before publishing
-- In `index.html`, update the name, school, date, time, venue and address.
-- The venue, date, time, contact phone and Google Maps search link have been filled in. Update them in `index.html` if needed.
-- Three styled photo placeholders are included. To add photos later, replace each `.photo-placeholder` block in `index.html` with an image tag pointing to your photo in `assets/`.
-- RSVP is preconfigured to `dinhtri2005@gmail.com` in `script.js`.
-- Change `Class of 2026` if needed.
+## Personalize
+- Text, date, venue, parking: edit `index.html`.
+- RSVP email: edit `RSVP_EMAIL` at the top of `script.js`.
+- Event date/time for the countdown: edit `EVENT_START` in `script.js`.
+- Photos: see `assets/README.txt`.
 
 ## Publish with GitHub Pages
-1. Create a new public GitHub repository.
-2. Upload all files and folders from this project.
-3. Open Settings → Pages.
-4. Select Deploy from a branch → `main` → `/ (root)` → Save.
-5. GitHub Pages will provide your website URL.
+1. Create a new public repository on GitHub.
+2. Click **Add file → Upload files** and drag in everything inside this folder (including the `assets` folder and `.nojekyll`), then **Commit changes**.
+3. Go to **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
+4. Wait 1-2 minutes. Your URL will be `https://<username>.github.io/<repository-name>/`.
 
 ## Notes
-- This is a static website; RSVP uses the visitor's email app via `mailto:`. For a database-backed RSVP form, connect Formspree, Google Forms or another form service.
-- Google Fonts requires an internet connection.
+- RSVP opens the visitor's email app (`mailto:`). For a database-backed form, connect Formspree or Google Forms.
+- Google Fonts needs an internet connection.
 - Use photos you own or have permission to publish.
