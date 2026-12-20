@@ -154,7 +154,17 @@ function showThanks(key, en) {
   const el = $("thanks");
   el.dataset.i18n = key; el.dataset.en = en;
   el.classList.remove("hidden");
-  setLang(lang);
+  // ---------- Photo viewer: click a photo to see it larger ----------
+const lb = $("lightbox"), lbImg = lb.querySelector("img");
+document.querySelectorAll(".frame img").forEach(img => {
+  const show = () => { lbImg.src = img.src; lbImg.alt = img.alt; lb.showModal(); };
+  img.tabIndex = 0;
+  img.addEventListener("click", show);
+  img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } });
+});
+lb.addEventListener("click", () => lb.close());
+
+setLang(lang);
 }
 $("rsvpForm").addEventListener("submit", async e => {
   e.preventDefault();

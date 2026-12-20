@@ -114,6 +114,12 @@ background:radial-gradient(ellipse at 50% 30%,#1d4872 0,#0e2848 40%,#06101f 100%
 .ph:before{content:"";position:absolute;inset:8px;border:1px dashed #a88b5088}
 .ph span{font:500 20px/1.2 var(--serif);color:var(--navy)}
 
+.frame img{cursor:zoom-in}
+.frame.banner{grid-column:span 4;grid-row:span 2;transform:none}.frame.banner:hover{transform:translateY(-4px)}
+.lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+.lightbox::backdrop{background:#06101fee}
+.lightbox img{display:block;max-width:96vw;max-height:94vh;border-radius:6px;cursor:zoom-out;box-shadow:0 20px 60px #000a}
+
 /* RSVP */
 .rsvp{background:var(--navy);color:#fff}
 .rsvp-box{max-width:560px;margin:0 auto;text-align:center}
@@ -142,7 +148,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;gap:10px;flex-wrap:wrap}fields
   .ticket{grid-template-columns:1fr}.ticket-cal:after{display:none}.ticket-info{padding:30px 24px}
   .parking li{grid-template-columns:34px 1fr;gap:6px 14px}.parking li .link{grid-column:2;justify-self:start}
   .gallery .sec-head{flex-direction:column;align-items:start}
-  .photos{grid-template-columns:1fr 1fr;grid-auto-rows:190px;gap:16px}.big{grid-column:span 2;grid-row:span 2}
+  .photos{grid-template-columns:1fr 1fr;grid-auto-rows:190px;gap:16px}.big{grid-column:span 2;grid-row:span 2}.frame.banner{grid-column:span 2;grid-row:auto}
   .countdown div{min-width:76px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
