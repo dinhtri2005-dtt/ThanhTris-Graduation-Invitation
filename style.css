@@ -11,6 +11,13 @@ em{font-style:italic;color:var(--gold)}
 .link{font-size:14px;font-weight:500;color:var(--blue);border-bottom:1px solid var(--gold);padding-bottom:2px;white-space:nowrap}
 .link:hover{color:var(--ink)}
 
+/* Language switch */
+.lang-btn{font:600 13px var(--sans);letter-spacing:.06em;display:inline-flex;border:1px solid #c8a35a99;border-radius:999px;background:#08182c66;color:#c4d0dd;padding:3px;cursor:pointer}
+.lang-btn span{padding:5px 11px;border-radius:999px;transition:background .2s,color .2s}
+html[lang=en] .lang-btn [data-l=en],html[lang=vi] .lang-btn [data-l=vi]{background:var(--gold);color:var(--ink)}
+.opening .lang-btn{position:absolute;top:18px;right:18px;z-index:5}
+.nav-right{display:flex;align-items:center;gap:12px}
+
 /* Opening */
 .opening{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;color:#fff;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;
 background:radial-gradient(ellipse at 50% 30%,#1d4872 0,#0e2848 40%,#06101f 100%)}
